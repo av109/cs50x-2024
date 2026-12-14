@@ -1,21 +1,7 @@
-# CS50x Solutions
+# CS50x 2024 solutions
 
-My solutions for Harvard's CS50x course. These solutions are for reference only - please follow CS50's Academic Honesty guidelines.
+These are my submissions for CS50x, organized by problem set. The folders follow the course from C through Python, SQL and web development.
 
-## Structure
+Pick a folder from `pset1/` through `pset9/`, then open the exercise inside it. In the CS50 environment, compile a C file such as `hello.c` with `make hello` and run `./hello`. For a Python solution, run `python filename.py` from its directory. Some exercises need the course's starter files or datasets.
 
-Each week contains problem sets (psets) and labs:
-
-- Week 0: Scratch
-- Week 1: C
-- Week 2: Arrays
-- Week 3: Algorithms
-- Week 4: Memory
-- Week 5: Data Structures
-- Week 6: Python
-- Week 7: SQL
-- Week 8: HTML, CSS, JavaScript
-- Week 9: Flask
-- Week 10: Final Project
-
-
+Use these solutions for reference and follow CS50’s academic honesty guidelines.
